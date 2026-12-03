@@ -18,7 +18,7 @@ Entry for the Make.fun bounty
 > My manager is so busy he scheduled a meeting with himself — then cancelled it for being unproductive.
 
 The joke is original work written in the building session. It is a single
-line of 103 characters (gate: 1–200 characters of UTF-8 text), centred on
+line of 101 characters (gate: 1–200 characters of UTF-8 text), centred on
 a manager and a meeting — the heart of office life.
 
 ## Files
